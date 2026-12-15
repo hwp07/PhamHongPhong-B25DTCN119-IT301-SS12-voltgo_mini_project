@@ -1,0 +1,19 @@
+[
+  "test_cong_khai.py::test_bo_phien_xong_vi_du",
+  "test_cong_khai.py::test_chuong_trinh_menu",
+  "test_cong_khai.py::test_lich_dat_huy_hoan_tac",
+  "test_cong_khai.py::test_lich_lam_lai",
+  "test_cong_khai.py::test_queue_roi_hang_xe_giua",
+  "test_cong_khai.py::test_queue_vao_truoc_ra_truoc",
+  "test_cong_khai.py::test_stack_vao_sau_ra_truoc",
+  "test_cong_khai.py::test_tien_sac_vi_du",
+  "test_cong_khai.py::test_tram_xep_hang_va_goi_xe",
+  "test_cua_toi.py::test_lich_huy_dau_cuoi_va_hoan_tac_lam_lai",
+  "test_cua_toi.py::test_lich_rong_va_loi_dat_huy",
+  "test_cua_toi.py::test_lich_thao_tac_moi_xoa_lam_lai_nhung_loi_khong_xoa",
+  "test_cua_toi.py::test_queue_mot_phan_tu_va_lay_het_them_lai",
+  "test_cua_toi.py::test_queue_roi_hang_tat_ca_vi_tri",
+  "test_cua_toi.py::test_queue_rong_va_ngoai_le",
+  "test_cua_toi.py::test_stack_mot_phan_tu_va_lay_het_them_lai",
+  "test_cua_toi.py::test_stack_rong_ngoai_le_va_clear"
+]
